@@ -1,13 +1,13 @@
 [project]
 name = "stat-xplore-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "MCP server and API for DWP Stat-Xplore"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "fastapi>=0.115.0",
     "httpx>=0.28.0",
-    "mcp>=1.0.0",
+    "mcp>=1.0.0,<2",
     "modal>=0.68.0",
     "pydantic>=2.10.0",
     "pydantic-settings>=2.7.0",
